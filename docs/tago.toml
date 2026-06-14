@@ -1,0 +1,10 @@
+title       = "audiodb"
+baseURL     = "https://audiodb-cli.tamnd.com/"
+description = "A command line for audiodb."
+contentDir  = "content"
+outputDir   = "public"
+theme       = "tago-doks"
+syntaxHighlight = "true"
+
+[params]
+github = "https://github.com/tamnd/audiodb-cli"
